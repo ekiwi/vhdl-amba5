@@ -29,3 +29,5 @@ jobs:
           export HBS_TOOL=ghdl
           export HBS_BUILD_DIR=build-apb-ghdl
           ./hbs test apb
+          ls apb
+          ls apb/**/
